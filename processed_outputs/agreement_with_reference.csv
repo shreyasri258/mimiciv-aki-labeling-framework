@@ -1,0 +1,4 @@
+label,kappa,fp,fn
+Combined,0.9331,508,162
+Urine,0.9756,71,151
+Creatinine,0.8274,567,46
